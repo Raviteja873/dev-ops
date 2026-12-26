@@ -53,10 +53,10 @@ To push all running local code files to GitHub:
    https://github.com/Raviteja873/.-Github-practice.git
    ```
 
-> 💡 **Suggested Image for Your Repo:**  
-> Add your screenshot of the **Create a new repository** page in GitHub.
 
-<img width="940" height="667" alt="Create a new repository page" src="https://github.com/user-attachments/assets/f0605e3d-6ce1-43d3-88c5-a49a1c5f3e05" />
+
+<img width="1038" height="736" alt="Screenshot 2026-12-26 214743" src="https://github.com/user-attachments/assets/4827d32e-49b0-45b0-9820-b3a76c5786f0" />
+
 
 
 ---
