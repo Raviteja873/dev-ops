@@ -55,7 +55,8 @@ To push all running local code files to GitHub:
 
 > 💡 **Suggested Image for Your Repo:**\
 > Add your screenshot of the **Create a new repository** page in GitHub.\
-> `![Create GitHub Repository](./images/github-create-repo.png)`
+> `<img width="940" height="667" alt="image" src="https://github.com/user-attachments/assets/f0605e3d-6ce1-43d3-88c5-a49a1c5f3e05" />
+`
 
 ---
 
@@ -130,7 +131,8 @@ Now open GitHub in your browser and refresh your repository. All your pushed fil
 
 > 💡 **Suggested Image for Your Repo:**\
 > Add your screenshot showing the files successfully pushed inside your GitHub repository.\
-> `![Files Pushed to GitHub](./images/github-files-pushed.png)`
+> `<img width="940" height="571" alt="image" src="https://github.com/user-attachments/assets/c1e6dc23-f553-43c3-a9d6-913303bd770c" />
+)`
 
 ---
 
