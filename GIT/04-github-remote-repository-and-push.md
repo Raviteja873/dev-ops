@@ -130,10 +130,8 @@ When you paste your PAT token at the `Password` prompt in Linux, **nothing will 
 
 Now open GitHub in your browser and refresh your repository. All your pushed files will be visible there.
 
-> 💡 **Suggested Image for Your Repo:**\
-> Add your screenshot showing the files successfully pushed inside your GitHub repository.\
-> `<img width="940" height="571" alt="image" src="https://github.com/user-attachments/assets/c1e6dc23-f553-43c3-a9d6-913303bd770c" />
-)`
+<img width="1043" height="633" alt="Screenshot 2026-12-26 215105" src="https://github.com/user-attachments/assets/46073c8b-062f-40b9-a4ae-c7b4aabb441a" />
+
 
 ---
 
