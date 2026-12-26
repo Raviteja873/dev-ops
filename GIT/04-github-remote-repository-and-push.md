@@ -1,6 +1,3 @@
-
-
-Revert
 # GitHub – Remote Repository, Personal Access Token (PAT) & Pushing Branches
 
 > **Environment:** Amazon Linux 2023 EC2 Instance (`ec2-server`)\
