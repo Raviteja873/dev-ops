@@ -1,23 +1,5 @@
 
 
-
-
-RAVI TEJA
-Pro
-
-GitHub Remote Repository, PAT & Pushing Branches
-
-
-
-Code
-
-Preview
-
-Export
-
-
-Unsaved edits
-
 Revert
 # GitHub – Remote Repository, Personal Access Token (PAT) & Pushing Branches
 
