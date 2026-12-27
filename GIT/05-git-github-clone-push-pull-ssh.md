@@ -475,11 +475,19 @@ The output shows a fast-forward update and creation of `index.html`. The final l
 
 Create an `images` folder in the repository alongside this Markdown file. Save your screenshots using the suggested names and replace each placeholder comment with a Markdown image link, for example:
 
-```markdown
-![GitHub HTTPS clone URL](images/03.png)
-<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/3e03427a-a19a-4a53-b6ea-c84fb3c9e1c5" />
 
-```
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/0fd7e24f-f8e9-48ef-82d5-725c02382364" />
+<img width="940" height="218" alt="image" src="https://github.com/user-attachments/assets/6ab0124f-f8db-4232-80c8-55653c40090b" />
+<img width="940" height="350" alt="image" src="https://github.com/user-attachments/assets/6b7f3e7e-d90e-4f09-b7dd-06ee4667b556" />
+<img width="940" height="162" alt="image" src="https://github.com/user-attachments/assets/23db4743-6f1a-4001-950e-4e19f4e0f45a" />
+<img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/55106aa5-2b20-4686-adae-962b36931ef6" />
+<img width="940" height="571" alt="image" src="https://github.com/user-attachments/assets/ae3989bf-b919-498c-ac5d-af599c97b80e" />
+<img width="558" height="503" alt="image" src="https://github.com/user-attachments/assets/95883d2c-8be0-47c6-8fe7-2f761191e2af" />
+
+
+
+
+
 
 Before uploading screenshots, hide tokens, private keys, personal account details and infrastructure identifiers.
 
