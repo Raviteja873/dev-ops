@@ -477,6 +477,8 @@ Create an `images` folder in the repository alongside this Markdown file. Save y
 
 ```markdown
 ![GitHub HTTPS clone URL](images/03.png)
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/3e03427a-a19a-4a53-b6ea-c84fb3c9e1c5" />
+
 ```
 
 Before uploading screenshots, hide tokens, private keys, personal account details and infrastructure identifiers.
