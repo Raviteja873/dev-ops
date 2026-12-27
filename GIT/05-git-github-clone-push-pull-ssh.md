@@ -473,7 +473,6 @@ The output shows a fast-forward update and creation of `index.html`. The final l
 
 ## 14. Adding reference screenshots
 
-Create an `images` folder in the repository alongside this Markdown file. Save your screenshots using the suggested names and replace each placeholder comment with a Markdown image link, for example:
 
 
 <img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/0fd7e24f-f8e9-48ef-82d5-725c02382364" />
