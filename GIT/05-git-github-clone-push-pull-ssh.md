@@ -489,7 +489,4 @@ Create an `images` folder in the repository alongside this Markdown file. Save y
 
 
 
-``` 
-Before uploading screenshots, hide tokens, private keys, personal account details and infrastructure identifiers.
 
-**Documentation note:** Terminal examples are preserved from the supplied practice, including repeated commands, warnings, commit IDs, filenames and directory listings. Account handle, EC2 hostname and host connection details were replaced with placeholders for public sharing. Branch names were retained as learning examples. No token or private key content was present in the supplied transcript. Additional recommended commands and explanations are distinguished from observed practice.```
